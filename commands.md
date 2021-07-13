@@ -1,0 +1,73 @@
+## users
+* 8ball
+* activities
+* birthday
+  * set
+  * remove
+* color
+* config
+  * user
+    * list
+    * set
+* crypto
+  * calculate
+  * exchange
+* encode
+* decode
+* get
+  * data
+  * guildprofile
+  * userprofile
+* hello
+* issue
+* leaderboard
+  * messages
+  * sticks
+* minecraft
+  * info
+  * online
+  * start
+  * stop
+* ping
+* roll
+* shorten
+* stick
+  * active
+* suggest
+* time
+* timer
+## server owners
+* admin
+  * ignore
+    * add
+    * remove
+* birthday
+  * setup
+* clear
+  * activity_cache
+* config
+  * server
+    * list
+    * set
+* minecraft
+  * command
+* poll
+* qotd
+  * setup
+* stick
+  * setup
+  * reroll
+## bot owner
+* extension
+  * reload
+  * load
+  * unload
+* dev
+  * commit
+  * fsave
+  * test
+  * clear_console
+  * reload_file
+  * note
+* clear
+  * idCache
