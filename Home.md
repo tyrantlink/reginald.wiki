@@ -1,1 +1,1 @@
-Welcome to the reginald wiki!
+reginald
