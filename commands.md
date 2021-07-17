@@ -286,7 +286,7 @@
       * keys
         * <h4 id='user-config-option-ignored'>ignored</h4>
 
-          * have reginald ignore you, just like your parents. dadBot and autoresponses will not response to you.
+          * have reginald ignore you, just like your parents. dadBot and autoresponses will not response to you. you cannot receive the talking stick with this enabled.
           * default: False
 
 <h2 id='crypto'>crypto</h2>
