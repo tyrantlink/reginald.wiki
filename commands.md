@@ -68,6 +68,7 @@
   * [add_server](#minecraft-add_server)
   * [command](#minecraft-command)
   * [info](#minecraft-info)
+  * [list](#minecraft-list)
   * [start](#minecraft-start)
   * [stop](#minecraft-stop)
   * [online](#minecraft-online)
@@ -513,6 +514,12 @@
     * \<server:str\>
     * /minecraft info PO3
   
+  * <h4 id='minecraft-list'>list</h4>
+
+    * lists all minecraft servers
+    * none
+    * /minecraft list
+
   * <h4 id='minecraft-start'>start</h4>
 
     * start a minecraft server
